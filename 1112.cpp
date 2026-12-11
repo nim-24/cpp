@@ -1,8 +1,11 @@
 #include <iostream>
+#include <windows.h>
+#include <string> 
 using namespace std;
-
 int main()
 {
+    SetConsoleCP(65001);
+    SetConsoleOutputCP(65001);
     int n;
     cin >> n;
 
@@ -42,10 +45,13 @@ int main()
 
 
 #include <iostream>
+#include <windows.h>
+#include <string> 
 using namespace std;
-
 int main()
 {
+    SetConsoleCP(65001);
+    SetConsoleOutputCP(65001);
     int n;
     cin >> n;
 
