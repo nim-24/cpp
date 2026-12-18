@@ -32,3 +32,27 @@ int main() {
         cout << s.name << " " << s.grade << '\n';
     }
 }
+
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    SetConsoleCP(65001);
+    SetConsoleOutputCP(65001);
+    string s;
+    getline(cin, s);              
+
+    for (int shift = 0; shift < 26; shift++) {
+        for (char c : s) {
+            if (c >= 'a' && c <= 'z')
+                cout << char('a' + (c - 'a' + shift) % 26);
+            else if (c >= 'A' && c <= 'Z')
+                cout << char('A' + (c - 'A' + shift) % 26);
+            else
+                cout << c;        
+        }
+        cout << '\n';
+    }
+}
